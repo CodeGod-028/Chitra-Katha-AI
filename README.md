@@ -29,9 +29,9 @@ After testing all models, the **SDXL + LoRA** method stood out because:
 ## 🖼️ Generation Gallery
 | Prompt Sample | Output Image |
 | :--- | :--- |
-| **"A tiny dragon..."** | ![Sample](outputs/dragon.png) |
-| **"A magical fox..."** | ![Sample](outputs/fox.png) |
-| **"Robot fishing..."** | ![Sample](outputs/robot.png) |
+| **"A tiny dragon..."** | ![Sample](outputs/story_image_ghibli_01.png) |
+| **"A magical fox..."** | ![Sample](outputs/story_image_ghibli_06.png) |
+| **"Robot fishing..."** | ![Sample](outputs/story_image_ghibli_09.png) |
 
 ---
 
